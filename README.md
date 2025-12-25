@@ -78,7 +78,7 @@ To enable a builtin renderer you should first add its third party library to you
 const cl = @import("clay-zig");
 
 const raylib_dep = b.dependency("raylib-zig", .{ ... });
-cl.enableRenderer(exe.root_module, clay_dep, .{ .raylib = raylib_dep.module("raylib") });
+cl.enableRaylibRenderer(exe, clay_dep, raylib_dep);
 ```
 
 ### Quick Start
